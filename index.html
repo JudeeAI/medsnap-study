@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>MedSnap Study — Nursing Quizzes &amp; Flashcards by @medsnapdaily</title>
+    <meta
+      name="description"
+      content="Free, lightweight, offline-ready nursing and medical student quizzes, flashcards, and daily questions by @medsnapdaily."
+    />
+    <meta name="theme-color" content="#0f766e" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="MedSnap Study" />
+    <meta property="og:title" content="MedSnap Study — Nursing Quizzes &amp; Flashcards" />
+    <meta
+      property="og:description"
+      content="Free mobile-first nursing quizzes, flashcards, and daily streaks by @medsnapdaily."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="MedSnap Study — Nursing Quizzes &amp; Flashcards" />
+    <meta
+      name="twitter:description"
+      content="Free mobile-first nursing quizzes, flashcards, and daily streaks by @medsnapdaily."
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('medsnap_theme');
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (saved === 'dark' || (!saved && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-slate-50 text-slate-900 antialiased dark:bg-slate-950 dark:text-slate-100">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
