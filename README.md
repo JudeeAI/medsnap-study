@@ -148,3 +148,40 @@ Both `vercel.json` and `netlify.toml` are included with SPA routing fallbacks.
 1. In Vercel (**Project → Settings → Domains**) or Netlify (**Site settings → Domain management**), enter your domain (e.g. `study.medsnapdaily.com`).
 2. Add the DNS `A` or `CNAME` record shown by your host at your domain registrar.
 3. Wait for SSL provisioning (usually 1–5 minutes), then update `siteUrl` in `src/lib/config.ts`, `public/robots.txt`, and `public/sitemap.xml`.
+
+---
+
+## Optional: Weekly Leaderboard (Supabase)
+
+The app works 100% offline without a backend. If you want to enable the optional weekly leaderboard:
+
+1. Create a free project at [supabase.com](https://supabase.com).
+2. Run this SQL in the Supabase SQL Editor:
+   ```sql
+   create table if not exists public.weekly_leaderboard (
+     id uuid primary key default gen_random_uuid(),
+     nickname text not null,
+     week_key text not null,
+     points integer not null default 0,
+     streak integer not null default 0,
+     updated_at timestamptz not null default now(),
+     unique (nickname, week_key)
+   );
+
+   alter table public.weekly_leaderboard enable row level security;
+
+   create policy "Public read leaderboard"
+     on public.weekly_leaderboard for select using (true);
+
+   create policy "Public upsert leaderboard"
+     on public.weekly_leaderboard for insert with check (true);
+
+   create policy "Public update leaderboard"
+     on public.weekly_leaderboard for update using (true);
+   ```
+3. In Vercel or Netlify project environment variables, add the keys listed in `.env.example`:
+   - `VITE_ENABLE_LEADERBOARD=true`
+   - `VITE_SUPABASE_URL=https://your-project.supabase.co`
+   - `VITE_SUPABASE_ANON_KEY=your-anon-key`
+4. Trigger a redeploy. If any of these variables are missing or `VITE_ENABLE_LEADERBOARD` is not `true`, the leaderboard stays hidden and the app works normally.
+

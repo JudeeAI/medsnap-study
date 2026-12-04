@@ -8,6 +8,8 @@ import { getEffectiveCurrentStreak, getLocalDateKey } from '../lib/streak';
 import { StudyProgress } from '../types';
 import { TopicIcon } from '../components/TopicIcon';
 import { SeoHead } from '../components/SeoHead';
+import { WeeklyLeaderboard } from '../components/WeeklyLeaderboard';
+import { isLeaderboardEnabled } from '../lib/leaderboard';
 
 export function ProgressPage() {
   const [progress, setProgress] = useState<StudyProgress>(loadProgress);
@@ -224,6 +226,14 @@ export function ProgressPage() {
           })}
         </div>
       </div>
+
+      {/* Optional Supabase Weekly Leaderboard (hidden unless configured) */}
+      {isLeaderboardEnabled() && (
+        <WeeklyLeaderboard
+          points={totalQuizCorrect * 10 + currentStreak * 5}
+          streak={currentStreak}
+        />
+      )}
 
       {/* Reset progress with confirmation step */}
       <div className="rounded-2xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900">
