@@ -1,0 +1,47 @@
+[
+  {
+    "id": "fund-q-01",
+    "topicId": "fundamentals",
+    "question": "A client with Clostridioides difficile (C. diff) infection has watery diarrhea. Which hand hygiene method is required after removing gloves?",
+    "options": [
+      "Wash hands thoroughly with soap and water",
+      "Use alcohol-based hand sanitizer only",
+      "Wipe hands with a dry paper towel",
+      "No hand hygiene is needed if gloves remained intact"
+    ],
+    "correctIndex": 0,
+    "explanation": "Alcohol-based rubs do not kill C. difficile spores. Mechanical friction with soap and water is required to remove spores.",
+    "difficulty": "easy",
+    "reviewed": false
+  },
+  {
+    "id": "fund-q-02",
+    "topicId": "fundamentals",
+    "question": "When delegating tasks to unlicensed assistive personnel (UAP), which assignment is appropriate?",
+    "options": [
+      "Obtaining routine vital signs and intake/output for a stable postoperative client",
+      "Assessing lung sounds after a newly placed chest tube",
+      "Teaching a client how to self-administer subcutaneous insulin",
+      "Evaluating a client's response to an IV pain medication"
+    ],
+    "correctIndex": 0,
+    "explanation": "Assessment, teaching, and clinical evaluation remain the RN's responsibility. Routine vital signs and I&O on stable clients can be safely delegated to UAP.",
+    "difficulty": "easy",
+    "reviewed": false
+  },
+  {
+    "id": "fund-q-03",
+    "topicId": "fundamentals",
+    "question": "Which action best prevents catheter-associated urinary tract infection (CAUTI) in a hospitalized adult?",
+    "options": [
+      "Keep the drainage bag below bladder level and remove the catheter as soon as clinically appropriate",
+      "Routinely irrigate the catheter daily with sterile saline",
+      "Disconnect the tubing every shift to empty urine faster",
+      "Rest the drainage bag flat on the floor beside the bed"
+    ],
+    "correctIndex": 0,
+    "explanation": "Maintaining a closed, gravity-dependent drainage system below bladder level (without touching the floor) and minimizing catheter duration are key CAUTI prevention steps.",
+    "difficulty": "medium",
+    "reviewed": false
+  }
+]

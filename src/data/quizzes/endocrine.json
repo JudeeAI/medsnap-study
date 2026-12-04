@@ -1,0 +1,47 @@
+[
+  {
+    "id": "endo-q-01",
+    "topicId": "endocrine",
+    "question": "A client with type 1 diabetes receives regular insulin subcutaneously at 07:30. When is the client at highest risk for insulin-peak hypoglycemia?",
+    "options": [
+      "Around 09:30 to 12:30 (2 to 5 hours after injection)",
+      "Within 5 minutes of injection",
+      "18 to 24 hours after injection",
+      "Regular insulin has no peak effect"
+    ],
+    "correctIndex": 0,
+    "explanation": "Short-acting regular insulin typically onsets in 30-60 minutes and peaks around 2 to 4-5 hours after subcutaneous injection.",
+    "difficulty": "easy",
+    "reviewed": false
+  },
+  {
+    "id": "endo-q-02",
+    "topicId": "endocrine",
+    "question": "Which finding helps differentiate diabetic ketoacidosis (DKA) from hyperosmolar hyperglycemic state (HHS)?",
+    "options": [
+      "Significant metabolic acidosis and ketonemia in DKA",
+      "Severe dehydration only occurs in DKA",
+      "Blood glucose is always normal in HHS",
+      "Oral fluids are contraindicated in both once awake"
+    ],
+    "correctIndex": 0,
+    "explanation": "DKA features insulin deficiency leading to lipolysis, ketone production, Kussmaul respirations, and metabolic acidosis, whereas HHS typically presents with extreme hyperglycemia and dehydration without marked ketosis.",
+    "difficulty": "medium",
+    "reviewed": false
+  },
+  {
+    "id": "endo-q-03",
+    "topicId": "endocrine",
+    "question": "What key teaching should a nurse reinforce for a client starting oral levothyroxine for hypothyroidism?",
+    "options": [
+      "Take it on an empty stomach every morning with water, 30-60 minutes before breakfast",
+      "Take it with calcium and iron tablets at bedtime",
+      "Stop taking it once energy levels improve after 2 weeks",
+      "Double the dose whenever feeling unusually cold"
+    ],
+    "correctIndex": 0,
+    "explanation": "Food, calcium, iron, and antacids impair levothyroxine absorption. Consistent morning dosing on an empty stomach stabilizes thyroid hormone levels.",
+    "difficulty": "easy",
+    "reviewed": false
+  }
+]

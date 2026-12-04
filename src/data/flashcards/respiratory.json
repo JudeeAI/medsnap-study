@@ -1,0 +1,37 @@
+[
+  {
+    "id": "resp-fc-01",
+    "topicId": "respiratory",
+    "front": "Normal arterial blood gas (ABG) reference ranges",
+    "back": "pH: 7.35-7.45; PaCO2: 35-45 mmHg; HCO3-: 22-26 mEq/L; PaO2: 80-100 mmHg.",
+    "reviewed": false
+  },
+  {
+    "id": "resp-fc-02",
+    "topicId": "respiratory",
+    "front": "First action if a chest tube accidentally disconnects from the drainage unit",
+    "back": "Submerge the open distal end of the tube 2 cm into a bottle of sterile water/saline to re-establish a water seal while getting a new unit.",
+    "reviewed": false
+  },
+  {
+    "id": "resp-fc-03",
+    "topicId": "respiratory",
+    "front": "Silent chest in an acute asthma exacerbation means...",
+    "back": "Severe, life-threatening bronchoconstriction with minimal air movement — wheezing disappears because airflow is critically low.",
+    "reviewed": false
+  },
+  {
+    "id": "resp-fc-04",
+    "topicId": "respiratory",
+    "front": "Incentive spirometer teaching: inhale or exhale?",
+    "back": "Inhale slowly and deeply through the mouthpiece, hold breath 3-5 seconds, then exhale normally. Helps prevent postoperative atelectasis.",
+    "reviewed": false
+  },
+  {
+    "id": "resp-fc-05",
+    "topicId": "respiratory",
+    "front": "Pursed-lip breathing benefit in COPD",
+    "back": "Prolongs exhalation and creates positive back-pressure to keep small airways open and reduce air trapping.",
+    "reviewed": false
+  }
+]

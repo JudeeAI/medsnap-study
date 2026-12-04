@@ -1,0 +1,47 @@
+[
+  {
+    "id": "resp-q-01",
+    "topicId": "respiratory",
+    "question": "A client with severe COPD has baseline SpO2 around 89%. What target oxygen saturation range is typically ordered to prevent worsening hypercapnia?",
+    "options": [
+      "88% to 92%",
+      "99% to 100%",
+      "75% to 80%",
+      "No oxygen should ever be given to COPD clients"
+    ],
+    "correctIndex": 0,
+    "explanation": "Titrating oxygen to 88-92% treats hypoxemia safely while avoiding excessive oxygen administration that can worsen V/Q mismatch and hypercapnia in chronic CO2 retainers.",
+    "difficulty": "medium",
+    "reviewed": false
+  },
+  {
+    "id": "resp-q-02",
+    "topicId": "respiratory",
+    "question": "While caring for a client with a chest tube connected to a water-seal drainage system, the nurse observes continuous vigorous bubbling in the water-seal chamber. What does this indicate?",
+    "options": [
+      "An air leak in the system or from the pleural space that needs investigation",
+      "Normal functioning of the suction control mechanism",
+      "Complete lung re-expansion ready for immediate tube removal",
+      "Fluid obstruction inside the collection chamber"
+    ],
+    "correctIndex": 0,
+    "explanation": "Intermittent bubbling in the water-seal chamber may occur with a resolving pneumothorax, but continuous bubbling signals an air leak in the tubing connections or pleural leak.",
+    "difficulty": "medium",
+    "reviewed": false
+  },
+  {
+    "id": "resp-q-03",
+    "topicId": "respiratory",
+    "question": "Interpret this arterial blood gas (ABG): pH 7.28, PaCO2 56 mmHg, HCO3- 25 mEq/L.",
+    "options": [
+      "Uncompensated respiratory acidosis",
+      "Compensated metabolic alkalosis",
+      "Uncompensated metabolic acidosis",
+      "Uncompensated respiratory alkalosis"
+    ],
+    "correctIndex": 0,
+    "explanation": "pH is acidic (<7.35), PaCO2 is elevated (>45 mmHg) explaining the acidosis, and HCO3- remains in the normal range (22-26 mEq/L), indicating uncompensated respiratory acidosis.",
+    "difficulty": "medium",
+    "reviewed": false
+  }
+]

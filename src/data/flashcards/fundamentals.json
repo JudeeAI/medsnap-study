@@ -1,0 +1,37 @@
+[
+  {
+    "id": "fund-fc-01",
+    "topicId": "fundamentals",
+    "front": "Normal adult resting vital signs (HR, RR, SpO2)",
+    "back": "Heart rate: 60-100 bpm; Respiratory rate: 12-20 breaths/min; SpO2: 95-100% (88-92% in select COPD patients).",
+    "reviewed": false
+  },
+  {
+    "id": "fund-fc-02",
+    "topicId": "fundamentals",
+    "front": "Precautions requiring soap & water instead of alcohol hand rub",
+    "back": "Spore-forming organisms such as Clostridioides difficile (C. diff) and visibly soiled hands.",
+    "reviewed": false
+  },
+  {
+    "id": "fund-fc-03",
+    "topicId": "fundamentals",
+    "front": "Order of PPE removal (doffing) to avoid self-contamination",
+    "back": "Gloves -> Goggles/face shield -> Gown -> Mask/respirator, followed immediately by hand hygiene.",
+    "reviewed": false
+  },
+  {
+    "id": "fund-fc-04",
+    "topicId": "fundamentals",
+    "front": "Airborne vs. Droplet mask requirement",
+    "back": "Airborne (TB, measles, varicella): fit-tested N95 + negative-pressure room. Droplet (influenza, pertussis): surgical mask within 1-2 meters.",
+    "reviewed": false
+  },
+  {
+    "id": "fund-fc-05",
+    "topicId": "fundamentals",
+    "front": "ABC priority rule in bedside triage",
+    "back": "Airway (with C-spine if trauma) -> Breathing -> Circulation. Address immediate life threats before routine assessments.",
+    "reviewed": false
+  }
+]

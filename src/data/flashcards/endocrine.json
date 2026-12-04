@@ -1,0 +1,37 @@
+[
+  {
+    "id": "endo-fc-01",
+    "topicId": "endocrine",
+    "front": "Rule of 15 for conscious hypoglycemia (< 70 mg/dL or 3.9 mmol/L)",
+    "back": "Give 15 g of fast-acting carbohydrate (e.g., 4 oz juice or glucose tabs), recheck blood glucose in 15 minutes, repeat if still < 70 mg/dL.",
+    "reviewed": false
+  },
+  {
+    "id": "endo-fc-02",
+    "topicId": "endocrine",
+    "front": "Which insulin has 'no peak' and is given as basal coverage?",
+    "back": "Long-acting insulins such as insulin glargine or detemir (never mix glargine in the same syringe with other insulins).",
+    "reviewed": false
+  },
+  {
+    "id": "endo-fc-03",
+    "topicId": "endocrine",
+    "front": "Kussmaul respirations in DKA: pattern and purpose",
+    "back": "Deep, rapid breathing that blows off CO2 to compensate for severe metabolic acidosis.",
+    "reviewed": false
+  },
+  {
+    "id": "endo-fc-04",
+    "topicId": "endocrine",
+    "front": "Addisonian crisis (acute adrenal insufficiency) classic triad",
+    "back": "Severe hypotension/shock, hyponatremia, and hyperkalemia — treated urgently with IV hydrocortisone and isotonic saline.",
+    "reviewed": false
+  },
+  {
+    "id": "endo-fc-05",
+    "topicId": "endocrine",
+    "front": "Chvostek and Trousseau signs indicate which electrolyte issue?",
+    "back": "Hypocalcemia (often seen after accidental parathyroid injury during thyroidectomy). Keep IV calcium gluconate ready.",
+    "reviewed": false
+  }
+]

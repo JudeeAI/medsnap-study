@@ -1,0 +1,47 @@
+[
+  {
+    "id": "pharm-q-01",
+    "topicId": "pharmacology",
+    "question": "A client receiving morphine sulfate IV develops a respiratory rate of 8 breaths/min and pin-point pupils. Which reversal medication should the nurse prepare?",
+    "options": [
+      "Naloxone",
+      "Flumazenil",
+      "Protamine sulfate",
+      "Acetylcysteine"
+    ],
+    "correctIndex": 0,
+    "explanation": "Naloxone is a competitive opioid receptor antagonist that rapidly reverses opioid-induced respiratory depression and sedation.",
+    "difficulty": "easy",
+    "reviewed": false
+  },
+  {
+    "id": "pharm-q-02",
+    "topicId": "pharmacology",
+    "question": "Why are trough serum drug levels drawn immediately before the next scheduled dose of vancomycin?",
+    "options": [
+      "To confirm the lowest concentration stays safe and avoids nephrotoxicity or ototoxicity",
+      "To measure the highest peak concentration 30 minutes after infusion",
+      "To determine how fast oral tablets dissolve in gastric acid",
+      "To verify whether the client has an IgE-mediated allergy"
+    ],
+    "correctIndex": 0,
+    "explanation": "Trough levels reflect the drug's minimum concentration right before the next dose, helping ensure adequate clearance and preventing renal or auditory toxicity.",
+    "difficulty": "medium",
+    "reviewed": false
+  },
+  {
+    "id": "pharm-q-03",
+    "topicId": "pharmacology",
+    "question": "Which instruction should a nurse give a client prescribed an oral iron supplement (ferrous sulfate)?",
+    "options": [
+      "Expect dark green or black stools and take with vitamin C if stomach allows",
+      "Take every dose with a full glass of milk to maximize absorption",
+      "Stop the medication immediately if stool color darkens",
+      "Crush extended-release tablets into warm tea"
+    ],
+    "correctIndex": 0,
+    "explanation": "Oral iron commonly turns stools dark green/black (harmless). Vitamin C enhances absorption, whereas dairy/calcium and antacids reduce iron uptake.",
+    "difficulty": "easy",
+    "reviewed": false
+  }
+]

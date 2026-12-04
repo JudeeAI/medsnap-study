@@ -1,0 +1,62 @@
+[
+  {
+    "id": "cardiovascular",
+    "name": "Cardiovascular",
+    "slug": "cardiovascular",
+    "description": "Heart failure, hypertension, ACS/MI, ECG interpretation, cardiac pharmacology, and bedside nursing care.",
+    "icon": "heart-pulse",
+    "questionCount": 20,
+    "flashcardCount": 25,
+    "isSample": false
+  },
+  {
+    "id": "pharmacology",
+    "name": "Pharmacology",
+    "slug": "pharmacology",
+    "description": "High-alert medications, safe administration, therapeutic drug monitoring, and antidotes.",
+    "icon": "pill",
+    "questionCount": 3,
+    "flashcardCount": 5,
+    "isSample": true
+  },
+  {
+    "id": "fundamentals",
+    "name": "Fundamentals",
+    "slug": "fundamentals",
+    "description": "Vital signs, infection prevention, airway-breathing-circulation priorities, and safe delegation.",
+    "icon": "clipboard-list",
+    "questionCount": 3,
+    "flashcardCount": 5,
+    "isSample": true
+  },
+  {
+    "id": "respiratory",
+    "name": "Respiratory",
+    "slug": "respiratory",
+    "description": "Oxygen delivery, COPD vs. asthma, arterial blood gas basics, and chest tube safety.",
+    "icon": "wind",
+    "questionCount": 3,
+    "flashcardCount": 5,
+    "isSample": true
+  },
+  {
+    "id": "endocrine",
+    "name": "Endocrine",
+    "slug": "endocrine",
+    "description": "Diabetes emergencies, insulin peaks, thyroid storms, and adrenal insufficiency.",
+    "icon": "activity",
+    "questionCount": 3,
+    "flashcardCount": 5,
+    "isSample": true
+  },
+  {
+    "id": "maternal-child",
+    "name": "Maternal and Child Health",
+    "slug": "maternal-child",
+    "description": "Fetal heart rate monitoring, preeclampsia, postpartum hemorrhage, and pediatric milestones.",
+    "icon": "baby",
+    "questionCount": 3,
+    "flashcardCount": 5,
+    "isSample": true
+  }
+]

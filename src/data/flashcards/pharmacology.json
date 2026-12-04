@@ -1,0 +1,37 @@
+[
+  {
+    "id": "pharm-fc-01",
+    "topicId": "pharmacology",
+    "front": "Antidote for opioid overdose (morphine, fentanyl, oxycodone)",
+    "back": "Naloxone (opioid receptor antagonist). Watch for return of pain and repeat dosing because naloxone has a shorter half-life than many opioids.",
+    "reviewed": false
+  },
+  {
+    "id": "pharm-fc-02",
+    "topicId": "pharmacology",
+    "front": "Antidote for acetaminophen (paracetamol) overdose",
+    "back": "N-acetylcysteine (NAC) — replenishes glutathione to prevent hepatotoxicity.",
+    "reviewed": false
+  },
+  {
+    "id": "pharm-fc-03",
+    "topicId": "pharmacology",
+    "front": "Antidote for benzodiazepine toxicity",
+    "back": "Flumazenil (use cautiously in chronic benzodiazepine users or tricyclic co-ingestion due to seizure risk).",
+    "reviewed": false
+  },
+  {
+    "id": "pharm-fc-04",
+    "topicId": "pharmacology",
+    "front": "Vancomycin infusion reaction ('Red Man Syndrome') prevention",
+    "back": "Infuse slowly over at least 60 minutes (longer for higher doses). Slowing the infusion relieves histamine-mediated flushing.",
+    "reviewed": false
+  },
+  {
+    "id": "pharm-fc-05",
+    "topicId": "pharmacology",
+    "front": "Six core medication administration rights",
+    "back": "Right patient, right medication, right dose, right route, right time, and right documentation (plus right reason and evaluation).",
+    "reviewed": false
+  }
+]

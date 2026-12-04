@@ -1,0 +1,47 @@
+[
+  {
+    "id": "mc-q-01",
+    "topicId": "maternal-child",
+    "question": "A laboring client's fetal monitor shows late decelerations starting after the peak of contractions. What is the nurse's priority initial action?",
+    "options": [
+      "Reposition the client onto her left side, stop oxytocin if running, and give oxygen/IV fluids per protocol",
+      "Encourage the client to push harder during the next contraction",
+      "Document as benign early decelerations from head compression",
+      "Place the client flat on her back for a clearer tracing"
+    ],
+    "correctIndex": 0,
+    "explanation": "Late decelerations reflect uteroplacental insufficiency. Intrauterine resuscitation starts with lateral positioning to relieve vena cava compression, discontinuing oxytocin, and optimizing maternal oxygenation and perfusion.",
+    "difficulty": "medium",
+    "reviewed": false
+  },
+  {
+    "id": "mc-q-02",
+    "topicId": "maternal-child",
+    "question": "A postpartum client has heavy vaginal bleeding and a boggy uterus displaced above and to the right of the umbilicus. What should the nurse do first?",
+    "options": [
+      "Perform firm fundal massage while supporting the lower uterine segment, then assist with bladder emptying",
+      "Apply an ice pack and reassess in 2 hours",
+      "Lower the head of the bed and withhold all IV fluids",
+      "Administer oral iron before checking vital signs"
+    ],
+    "correctIndex": 0,
+    "explanation": "Uterine atony is the most common cause of postpartum hemorrhage; fundal massage stimulates contraction, and a full bladder displacing the uterus must be emptied.",
+    "difficulty": "easy",
+    "reviewed": false
+  },
+  {
+    "id": "mc-q-03",
+    "topicId": "maternal-child",
+    "question": "A client receiving IV magnesium sulfate for severe preeclampsia develops absent deep tendon reflexes and a respiratory rate of 10 breaths/min. Which antidote should be available at the bedside?",
+    "options": [
+      "Calcium gluconate",
+      "Potassium chloride",
+      "Protamine sulfate",
+      "Atropine"
+    ],
+    "correctIndex": 0,
+    "explanation": "Loss of patellar reflexes and respiratory depression indicate magnesium toxicity. Stop the infusion and prepare IV calcium gluconate as the antidote.",
+    "difficulty": "medium",
+    "reviewed": false
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cv-q-01",
+    "topicId": "cardiovascular",
+    "question": "A nurse assesses a client admitted with worsening left-sided heart failure. Which finding is most consistent with backward pulmonary congestion?",
+    "options": [
+      "Bibasilar inspiratory crackles and orthopnea",
+      "Sacral pitting edema and ascites",
+      "Distended neck veins when upright",
+      "Right upper quadrant liver tenderness"
+    ],
+    "correctIndex": 0,
+    "explanation": "Left-sided heart failure reduces forward output from the left ventricle, causing pressure and fluid to back up into the pulmonary veins and alveoli, producing crackles, dyspnea, and orthopnea.",
+    "infographic": "/infographics/cardio-heart-failure.webp",
+    "difficulty": "easy",
+    "reviewed": false
+  },
+  {
+    "id": "cv-q-02",
+    "topicId": "cardiovascular",
+    "question": "Which home instruction is the highest priority for a client newly discharged with chronic heart failure?",
+    "options": [
+      "Weigh yourself every morning after voiding and before breakfast",
+      "Restrict fluid intake only when ankle swelling becomes painful",
+      "Double the diuretic dose if shortness of breath occurs at night",
+      "Avoid all potassium-rich foods while taking any heart medication"
+    ],
+    "correctIndex": 0,
+    "explanation": "Daily morning weights on the same scale after voiding and before eating detect subtle fluid retention early (often before edema or dyspnea worsens). Sudden gains should be reported rather than self-adjusting diuretics.",
+    "infographic": "/infographics/cardio-heart-failure.webp",
+    "difficulty": "easy",
+    "reviewed": false
+  },
+  {
+    "id": "cv-q-03",
+    "topicId": "cardiovascular",
+    "question": "A client with acute decompensated heart failure develops severe dyspnea, SpO2 86%, and pink frothy sputum. Which positioning action should the nurse perform first?",
+    "options": [
+      "Place the client in High Fowler position with legs dangling if tolerated",
+      "Lay the client flat with both legs elevated on two pillows",
+      "Turn the client fully prone to improve posterior lung perfusion",
+      "Place the client in Trendelenburg position to support blood pressure"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sitting the client upright (High Fowler) and lowering the legs decreases venous return (preload) to the overloaded pulmonary circulation and eases diaphragmatic excursion.",
+    "infographic": "/infographics/cardio-heart-failure.webp",
+    "difficulty": "medium",
+    "reviewed": false
+  },
+  {
+    "id": "cv-q-04",
+    "topicId": "cardiovascular",
+    "question": "A client with heart failure receives intravenous furosemide 40 mg. Which laboratory change requires immediate follow-up before the next dose?",
+    "options": [
+      "Serum potassium of 2.9 mEq/L",
+      "Serum sodium of 137 mEq/L",
+      "Serum calcium of 9.2 mg/dL",
+      "Hemoglobin of 13.4 g/dL"
+    ],
+    "correctIndex": 0,
+    "explanation": "Loop diuretics such as furosemide promote renal potassium wasting. A potassium of 2.9 mEq/L indicates significant hypokalemia, which increases the risk of ventricular dysrhythmias and digoxin toxicity.",
+    "infographic": "/infographics/cardio-cardiac-drugs.webp",
+    "difficulty": "easy",
+    "reviewed": false
+  },
+  {
+    "id": "cv-q-05",
+    "topicId": "cardiovascular",
+    "question": "Before administering scheduled oral digoxin to an adult client, the nurse counts an apical pulse of 52 beats/min. What is the safest nursing action?",
+    "options": [
+      "Hold the dose and notify the prescribing provider",
+      "Give half the tablet now and recheck the pulse in 1 hour",
+      "Administer the full dose with food to slow absorption",
+      "Recheck a radial pulse for 15 seconds and give if regular"
+    ],
+    "correctIndex": 0,
+    "explanation": "Digoxin slows AV nodal conduction and heart rate. In adults, an apical pulse below 60 beats/min is a classic hold parameter requiring provider notification and assessment for toxicity.",
+    "infographic": "/infographics/cardio-cardiac-drugs.webp",
+    "difficulty": "easy",
+    "reviewed": false
+  },
+  {
+    "id": "cv-q-06",
+    "topicId": "cardiovascular",
+    "question": "A client taking digoxin reports new nausea, loss of appetite, and yellow-green halos around lights. Which electrolyte imbalance most strongly predisposes the client to this reaction?",
+    "options": [
+      "Hypokalemia",
+      "Hypernatremia",
+      "Hypercalcemia without symptoms",
+      "Mild hypermagnesemia"
+    ],
+    "correctIndex": 0,
+    "explanation": "Potassium and digoxin compete for binding on the Na+/K+-ATPase pump. Low serum potassium allows more digoxin to bind cardiac myocytes, precipitating digoxin toxicity.",
+    "infographic": "/infographics/cardio-cardiac-drugs.webp",
+    "difficulty": "medium",
+    "reviewed": false
+  },
+  {
+    "id": "cv-q-07",
+    "topicId": "cardiovascular",
+    "question": "A client newly started on lisinopril calls the clinic because of sudden lip and tongue swelling with a hoarse voice. What should the nurse advise?",
+    "options": [
+      "Seek emergency medical care immediately because angioedema can obstruct the airway",
+      "Take an over-the-counter antihistamine and monitor the swelling overnight",
+      "Continue the medication for one more week until the body adapts",
+      "Switch the dose to bedtime so facial swelling resolves by morning"
+    ],
+    "correctIndex": 0,
+    "explanation": "ACE inhibitors can trigger bradykinin-mediated angioedema of the lips, tongue, and larynx. Airway compromise can progress rapidly and requires emergency evaluation and permanent discontinuation of the ACE inhibitor.",
+    "infographic": "/infographics/cardio-cardiac-drugs.webp",
+    "difficulty": "medium",
+    "reviewed": false
+  },
+  {
+    "id": "cv-q-08",
+    "topicId": "cardiovascular",
+    "question": "Which symptom is a well-known, non-life-threatening adverse effect of ACE inhibitors that often prompts switching to an ARB?",
+    "options": [
+      "Persistent dry, hacking cough",
+      "Painful peripheral neuropathy",
+      "Dark orange discoloration of urine",
+      "Sudden tinnitus and hearing loss"
+    ],
+    "correctIndex": 0,
+    "explanation": "ACE inhibition prevents breakdown of bradykinin in the lungs, causing a chronic dry cough in some clients. Angiotensin II receptor blockers (ARBs) do not increase bradykinin and rarely cause this cough.",
+    "difficulty": "easy",
+    "reviewed": false
+  },
+  {
+    "id": "cv-q-09",
+    "topicId": "cardiovascular",
+    "question": "A client presents with a blood pressure of 214/124 mmHg, severe headache, confusion, and blurred vision. How should the nurse classify and prioritize this presentation?",
+    "options": [
+      "Hypertensive emergency requiring IV antihypertensives and close ICU monitoring",
+      "Hypertensive urgency managed with oral captopril and discharge home",
+      "White-coat hypertension requiring a repeat cuff check in 2 weeks",
+      "Isolated systolic hypertension needing only dietary sodium reduction"
+    ],
+    "correctIndex": 0,
+    "explanation": "Markedly elevated blood pressure accompanied by acute target-organ damage (encephalopathy, visual changes, chest pain, or renal injury) defines a hypertensive emergency and requires controlled IV BP reduction.",
+    "difficulty": "medium",
+    "reviewed": false
+  },
+  {
+    "id": "cv-q-10",
+    "topicId": "cardiovascular",
+    "question": "When teaching a client about sublingual nitroglycerin for stable angina, which instruction is accurate?",
+    "options": [
+      "Keep tablets in their original dark glass bottle and replace every 6 months once opened",
+      "Store a few tablets in a clear weekly pill organizer for easy access",
+      "Swallow the tablet whole with a full glass of water for faster relief",
+      "Take up to five tablets 2 minutes apart before calling emergency services"
+    ],
+    "correctIndex": 0,
+    "explanation": "Nitroglycerin degrades with light, heat, and moisture, so it belongs in its original tightly capped amber glass container. Standard teaching is one tablet under the tongue every 5 minutes (up to 3 doses), calling EMS if pain persists after the first dose.",
+    "infographic": "/infographics/cardio-mi-acs.webp",
+    "difficulty": "medium",
+    "reviewed": false
+  },
+  {
+    "id": "cv-q-11",
+    "topicId": "cardiovascular",
+    "question": "A male client with crushing substernal chest pain has a blood pressure of 134/82 mmHg. Before administering sublingual nitroglycerin, which medication history question is critical?",
+    "options": [
+      "Have you taken sildenafil or another PDE-5 inhibitor in the last 24 to 48 hours?",
+      "Did you eat grapefruit with breakfast this morning?",
+      "Have you taken an antihistamine for seasonal allergies today?",
+      "Are you currently taking a daily multivitamin with iron?"
+    ],
+    "correctIndex": 0,
+    "explanation": "Combining nitrates with phosphodiesterase-5 (PDE-5) inhibitors such as sildenafil or tadalafil causes synergistic vasodilation and life-threatening hypotension.",
+    "infographic": "/infographics/cardio-mi-acs.webp",
+    "difficulty": "medium",
+    "reviewed": false
+  },
+  {
+    "id": "cv-q-12",
+    "topicId": "cardiovascular",
+    "question": "A client arrives at triage complaining of pressure-like chest pain radiating to the left jaw for 25 minutes. What is the priority diagnostic test within the first 10 minutes?",
+    "options": [
+      "12-lead electrocardiogram (ECG)",
+      "Chest radiograph (X-ray)",
+      "Echocardiogram with Doppler",
+      "Fasting lipid panel"
+    ],
+    "correctIndex": 0,
+    "explanation": "Obtaining and interpreting a 12-lead ECG within 10 minutes of arrival rapidly identifies ST-elevation myocardial infarction (STEMI) so reperfusion therapy is not delayed.",
+    "infographic": "/infographics/cardio-mi-acs.webp",
+    "difficulty": "easy",
+    "reviewed": false
+  },
+  {
+    "id": "cv-q-13",
+    "topicId": "cardiovascular",
+    "question": "Why are serial cardiac troponin levels drawn over several hours in suspected acute myocardial infarction?",
+    "options": [
+      "Troponin begins rising 2 to 4 hours after injury and an initial single level may still be normal",
+      "Troponin disappears completely within 30 minutes of symptom onset",
+      "Serial levels measure kidney clearance of aspirin",
+      "Troponin only elevates when the client has chronic stable angina"
+    ],
+    "correctIndex": 0,
+    "explanation": "Cardiac troponin I and T are highly specific for myocardial necrosis, typically beginning to rise 2 to 4 hours after injury. Serial testing captures delayed elevation and confirms a rise-and-fall pattern.",
+    "difficulty": "medium",
+    "reviewed": false
+  },
+  {
+    "id": "cv-q-14",
+    "topicId": "cardiovascular",
+    "question": "Which ECG finding is most characteristic of acute myocardial injury (STEMI) during chest pain?",
+    "options": [
+      "Convex ST-segment elevation in two or more contiguous leads",
+      "Shortened PR interval with normal T waves",
+      "Sawtooth flutter waves with a regular ventricular rate",
+      "Isolated sinus bradycardia at 56 beats/min"
+    ],
+    "correctIndex": 0,
+    "explanation": "ST-segment elevation in anatomically contiguous leads reflects acute transmural myocardial injury and triggers urgent reperfusion protocols.",
+    "infographic": "/infographics/cardio-ecg-basics.webp",
+    "difficulty": "medium",
+    "reviewed": false
+  },
+  {
+    "id": "cv-q-15",
+    "topicId": "cardiovascular",
+    "question": "On a rhythm strip, the nurse sees no distinct P waves, wavy baseline fibrillatory activity, and an irregularly irregular R-R interval. Which rhythm is this?",
+    "options": [
+      "Atrial fibrillation",
+      "First-degree AV block",
+      "Sinus tachycardia",
+      "Idioventricular rhythm"
+    ],
+    "correctIndex": 0,
+    "explanation": "Atrial fibrillation is defined by chaotic atrial electrical activity without organized P waves and an irregularly irregular ventricular response. Loss of atrial kick and stasis in the left atrium increase stroke risk.",
+    "infographic": "/infographics/cardio-ecg-basics.webp",
+    "difficulty": "easy",
+    "reviewed": false
+  },
+  {
+    "id": "cv-q-16",
+    "topicId": "cardiovascular",
+    "question": "A telemetry monitor alarms with chaotic, rapid baseline undulations and no recognizable QRS complexes. The client is unresponsive and has no palpable pulse. What is the first priority?",
+    "options": [
+      "Begin high-quality CPR immediately and defibrillate as soon as pads are ready",
+      "Administer oral metoprolol to slow the ventricular rate",
+      "Obtain a full 12-lead ECG before touching the client",
+      "Place the client in left lateral recovery position and observe"
+    ],
+    "correctIndex": 0,
+    "explanation": "The rhythm is ventricular fibrillation (VF), a lethal shockable cardiac arrest rhythm. Immediate chest compressions and rapid unsynchronized defibrillation are essential for survival.",
+    "infographic": "/infographics/cardio-ecg-basics.webp",
+    "difficulty": "easy",
+    "reviewed": false
+  },
+  {
+    "id": "cv-q-17",
+    "topicId": "cardiovascular",
+    "question": "What does a normal PR interval on a surface ECG represent, and what is its normal duration?",
+    "options": [
+      "Atrial depolarization through AV nodal delay; 0.12 to 0.20 seconds",
+      "Ventricular repolarization; 0.04 to 0.10 seconds",
+      "Ventricular depolarization alone; 0.20 to 0.36 seconds",
+      "Purkinje fiber recovery; 0.40 to 0.50 seconds"
+    ],
+    "correctIndex": 0,
+    "explanation": "The PR interval spans from the start of the P wave to the start of the QRS complex, reflecting impulse conduction from the SA node across the atria and through the AV node (3 to 5 small boxes = 0.12-0.20 s).",
+    "infographic": "/infographics/cardio-ecg-basics.webp",
+    "difficulty": "medium",
+    "reviewed": false
+  },
+  {
+    "id": "cv-q-18",
+    "topicId": "cardiovascular",
+    "question": "A client receiving warfarin for atrial fibrillation has an INR of 2.6. How should the nurse interpret this value?",
+    "options": [
+      "Within the usual therapeutic range of 2.0 to 3.0 for atrial fibrillation",
+      "Critically subtherapeutic, requiring an immediate heparin bolus",
+      "Dangerously supratherapeutic, requiring IV vitamin K now",
+      "Unrelated to warfarin therapy because warfarin is monitored via aPTT"
+    ],
+    "correctIndex": 0,
+    "explanation": "For most indications such as atrial fibrillation and DVT/PE, the target INR on warfarin is 2.0 to 3.0. Unfractionated heparin is monitored using aPTT.",
+    "infographic": "/infographics/cardio-cardiac-drugs.webp",
+    "difficulty": "easy",
+    "reviewed": false
+  },
+  {
+    "id": "cv-q-19",
+    "topicId": "cardiovascular",
+    "question": "Which assessment finding after cardiac catheterization via the right femoral artery requires immediate intervention?",
+    "options": [
+      "Cool, pale right foot with absent dorsalis pedis pulse",
+      "Mild soreness at the groin dressing site",
+      "Need to void while lying supine",
+      "Blood pressure of 118/74 mmHg and heart rate of 76 beats/min"
+    ],
+    "correctIndex": 0,
+    "explanation": "A cool, pale extremity with diminished or absent distal pulses indicates acute arterial compromise (thrombosis, embolus, or hematoma compression) distal to the puncture site and requires urgent provider notification.",
+    "difficulty": "medium",
+    "reviewed": false
+  },
+  {
+    "id": "cv-q-20",
+    "topicId": "cardiovascular",
+    "question": "A client with newly diagnosed hypertension is prescribed metoprolol tartrate. Which clinical teaching point is most important for safety?",
+    "options": [
+      "Do not stop the medication abruptly, and rise slowly from sitting or lying positions",
+      "Expect a resting heart rate above 110 beats/min during the first week",
+      "Take the medication only when systolic blood pressure exceeds 160 mmHg",
+      "Skip the dose before any moderate walking exercise"
+    ],
+    "correctIndex": 0,
+    "explanation": "Abruptly stopping a beta-blocker can trigger rebound tachycardia, hypertension, or myocardial ischemia. Slow position changes reduce orthostatic dizziness.",
+    "difficulty": "hard",
+    "reviewed": false
+  }
+]

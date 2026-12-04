@@ -1,0 +1,177 @@
+[
+  {
+    "id": "cv-fc-01",
+    "topicId": "cardiovascular",
+    "front": "Left-sided vs. Right-sided Heart Failure: key backup location",
+    "back": "Left = Lungs (crackles, dyspnea, orthopnea, pink frothy sputum). Right = Rest of body (JVD, dependent edema, ascites, hepatomegaly, weight gain).",
+    "reviewed": false
+  },
+  {
+    "id": "cv-fc-02",
+    "topicId": "cardiovascular",
+    "front": "BNP (B-type Natriuretic Peptide) clinical meaning in heart failure",
+    "back": "Released by stretched ventricles during fluid overload. Normal is typically < 100 pg/mL; elevated levels support heart failure exacerbation.",
+    "reviewed": false
+  },
+  {
+    "id": "cv-fc-03",
+    "topicId": "cardiovascular",
+    "front": "Daily weight teaching rule for heart failure",
+    "back": "Weigh every morning after voiding, before breakfast, on the same scale in similar clothing. Report gain > 1 kg (2 lb) in 1 day or > 2.3 kg (5 lb) in 1 week.",
+    "reviewed": false
+  },
+  {
+    "id": "cv-fc-04",
+    "topicId": "cardiovascular",
+    "front": "Priority nursing position for acute pulmonary edema",
+    "back": "High Fowler (upright) with legs dependent/dangling if tolerated to reduce venous return (preload) and improve lung expansion.",
+    "reviewed": false
+  },
+  {
+    "id": "cv-fc-05",
+    "topicId": "cardiovascular",
+    "front": "Normal ECG intervals: PR interval and QRS duration",
+    "back": "PR interval: 0.12-0.20 seconds (3-5 small boxes). QRS duration: < 0.12 seconds (< 3 small boxes).",
+    "reviewed": false
+  },
+  {
+    "id": "cv-fc-06",
+    "topicId": "cardiovascular",
+    "front": "What does each major ECG wave represent?",
+    "back": "P wave = atrial depolarization; QRS complex = ventricular depolarization; T wave = ventricular repolarization.",
+    "reviewed": false
+  },
+  {
+    "id": "cv-fc-07",
+    "topicId": "cardiovascular",
+    "front": "ECG hallmark of Atrial Fibrillation & main complication",
+    "back": "Irregularly irregular R-R intervals with absent P waves (fibrillatory baseline). Main complication: atrial thrombus leading to embolic stroke.",
+    "reviewed": false
+  },
+  {
+    "id": "cv-fc-08",
+    "topicId": "cardiovascular",
+    "front": "Two shockable cardiac arrest rhythms",
+    "back": "Ventricular fibrillation (VF) and pulseless ventricular tachycardia (pVT). Priority: immediate high-quality CPR + unsynchronized defibrillation.",
+    "reviewed": false
+  },
+  {
+    "id": "cv-fc-09",
+    "topicId": "cardiovascular",
+    "front": "ST-segment elevation vs. ST-segment depression",
+    "back": "ST elevation = acute transmural myocardial injury (STEMI). ST depression or T-wave inversion = myocardial ischemia / NSTEMI.",
+    "reviewed": false
+  },
+  {
+    "id": "cv-fc-10",
+    "topicId": "cardiovascular",
+    "front": "First diagnostic goal within 10 minutes of suspected ACS/MI",
+    "back": "Obtain and interpret a 12-lead ECG within 10 minutes of arrival to identify STEMI quickly.",
+    "reviewed": false
+  },
+  {
+    "id": "cv-fc-11",
+    "topicId": "cardiovascular",
+    "front": "Why give chewable aspirin immediately in suspected MI?",
+    "back": "Chewing non-enteric-coated aspirin (162-325 mg) rapidly inhibits platelet aggregation via COX-1 to limit thrombus expansion.",
+    "reviewed": false
+  },
+  {
+    "id": "cv-fc-12",
+    "topicId": "cardiovascular",
+    "front": "Sublingual nitroglycerin: critical contraindications",
+    "back": "Do not give if systolic BP < 90 mmHg (or >30 mmHg below baseline) or if PDE-5 inhibitors (e.g., sildenafil, tadalafil) were taken within 24-48 hours.",
+    "reviewed": false
+  },
+  {
+    "id": "cv-fc-13",
+    "topicId": "cardiovascular",
+    "front": "Nitroglycerin tablet storage & administration teaching",
+    "back": "Keep in original dark glass bottle away from heat/moisture; replace every 6 months once opened. Place under tongue; call EMS if chest pain is unrelieved.",
+    "reviewed": false
+  },
+  {
+    "id": "cv-fc-14",
+    "topicId": "cardiovascular",
+    "front": "Cardiac troponin timing after myocardial injury",
+    "back": "Begins rising 2-4 hours after injury, peaks around 24 hours, and remains elevated for 7-10 days. Serial draws confirm diagnosis.",
+    "reviewed": false
+  },
+  {
+    "id": "cv-fc-15",
+    "topicId": "cardiovascular",
+    "front": "Digoxin pre-administration check & hold threshold",
+    "back": "Auscultate apical pulse for 1 full minute. Hold in adults if < 60 beats/min (or per facility order) and check serum potassium & digoxin level if toxicity suspected.",
+    "reviewed": false
+  },
+  {
+    "id": "cv-fc-16",
+    "topicId": "cardiovascular",
+    "front": "Classic signs & main trigger of Digoxin toxicity",
+    "back": "Trigger: Hypokalemia (K+ < 3.5 mEq/L). Signs: anorexia, nausea/vomiting, bradycardia, and visual changes (yellow-green halos).",
+    "reviewed": false
+  },
+  {
+    "id": "cv-fc-17",
+    "topicId": "cardiovascular",
+    "front": "Furosemide (loop diuretic): key labs & nursing precautions",
+    "back": "Monitor potassium (hypokalemia), BP, daily weight, and renal function. Administer in the morning to prevent nocturia; infuse IV slowly to avoid ototoxicity.",
+    "reviewed": false
+  },
+  {
+    "id": "cv-fc-18",
+    "topicId": "cardiovascular",
+    "front": "ACE inhibitors (-pril): two signature adverse effects",
+    "back": "1) Dry hacking cough (common, from bradykinin). 2) Angioedema of lips/tongue/airway (medical emergency). Also watch for hyperkalemia.",
+    "reviewed": false
+  },
+  {
+    "id": "cv-fc-19",
+    "topicId": "cardiovascular",
+    "front": "Beta-blockers (-olol): major safety teaching",
+    "back": "Check HR and BP before giving; never stop abruptly (rebound hypertension/angina); note beta-blockers can mask tachycardia of hypoglycemia.",
+    "reviewed": false
+  },
+  {
+    "id": "cv-fc-20",
+    "topicId": "cardiovascular",
+    "front": "Warfarin vs. Unfractionated Heparin: lab test & antidote",
+    "back": "Warfarin: monitor PT/INR (usual target 2.0-3.0); antidote = Vitamin K. Heparin IV: monitor aPTT; antidote = Protamine sulfate.",
+    "reviewed": false
+  },
+  {
+    "id": "cv-fc-21",
+    "topicId": "cardiovascular",
+    "front": "Hypertensive Urgency vs. Hypertensive Emergency",
+    "back": "Urgency: severe BP elevation (>=180/120) WITHOUT acute target-organ damage. Emergency: severe BP elevation WITH acute organ damage (brain, heart, kidneys, eyes).",
+    "reviewed": false
+  },
+  {
+    "id": "cv-fc-22",
+    "topicId": "cardiovascular",
+    "front": "First-line lifestyle pillars for hypertension",
+    "back": "DASH eating pattern, sodium reduction, regular aerobic activity, weight management, limiting alcohol, and smoking cessation.",
+    "reviewed": false
+  },
+  {
+    "id": "cv-fc-23",
+    "topicId": "cardiovascular",
+    "front": "Post-femoral cardiac catheterization nursing priorities",
+    "back": "Keep affected leg straight per protocol, check insertion site for hematoma/bleeding, and assess distal pulses, warmth, color, and sensation frequently.",
+    "reviewed": false
+  },
+  {
+    "id": "cv-fc-24",
+    "topicId": "cardiovascular",
+    "front": "Atypical MI symptoms common in women and older adults",
+    "back": "Unexplained fatigue, indigestion/nausea, jaw/neck/upper back discomfort, or shortness of breath even without crushing chest pain.",
+    "reviewed": false
+  },
+  {
+    "id": "cv-fc-25",
+    "topicId": "cardiovascular",
+    "front": "Normal adult serum potassium range & why cardiac nurses guard it",
+    "back": "3.5-5.0 mEq/L. Both hypokalemia and hyperkalemia alter myocardial cell excitability and can trigger fatal arrhythmias.",
+    "reviewed": false
+  }
+]

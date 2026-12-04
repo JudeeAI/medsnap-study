@@ -1,0 +1,37 @@
+[
+  {
+    "id": "mc-fc-01",
+    "topicId": "maternal-child",
+    "front": "VEAL CHOP mnemonic for fetal heart rate decelerations",
+    "back": "Variable = Cord compression; Early = Head compression; Accelerations = Okay (oxygenated); Late = Placental insufficiency.",
+    "reviewed": false
+  },
+  {
+    "id": "mc-fc-02",
+    "topicId": "maternal-child",
+    "front": "Normal baseline fetal heart rate (FHR) range",
+    "back": "110 to 160 beats/min with moderate variability (6-25 bpm).",
+    "reviewed": false
+  },
+  {
+    "id": "mc-fc-03",
+    "topicId": "maternal-child",
+    "front": "Signs of magnesium sulfate toxicity in preeclampsia",
+    "back": "Absent deep tendon reflexes (DTRs), respiratory rate < 12/min, urine output < 30 mL/hr, or altered consciousness. Antidote: calcium gluconate.",
+    "reviewed": false
+  },
+  {
+    "id": "mc-fc-04",
+    "topicId": "maternal-child",
+    "front": "Normal newborn APGAR assessment timing",
+    "back": "Scored at 1 minute and 5 minutes after birth across Appearance, Pulse, Grimace, Activity, and Respiration (0-10 points).",
+    "reviewed": false
+  },
+  {
+    "id": "mc-fc-05",
+    "topicId": "maternal-child",
+    "front": "Safe infant sleep teaching ('Back to Sleep')",
+    "back": "Always place baby supine on a firm, flat crib mattress with no loose blankets, pillows, bumpers, or stuffed toys.",
+    "reviewed": false
+  }
+]
