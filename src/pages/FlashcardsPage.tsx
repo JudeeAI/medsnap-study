@@ -5,6 +5,7 @@ import { loadAllFlashcards, loadFlashcardsByTopic, topics } from '../data';
 import { shuffleArray } from '../lib/scoring';
 import { loadProgress, updateFlashcardStatus } from '../lib/storage';
 import { Flashcard, StudyProgress } from '../types';
+import { SeoHead } from '../components/SeoHead';
 
 export function FlashcardsPage() {
   const [searchParams, setSearchParams] = useSearchParams();
@@ -153,6 +154,11 @@ export function FlashcardsPage() {
 
   return (
     <section className="space-y-4">
+      <SeoHead
+        title="Nursing Flashcards"
+        description="Tap-to-flip nursing and medical student flashcards with spaced repetition across key clinical topics."
+        path="/flashcards"
+      />
       <div>
         <h1 className="text-2xl font-bold tracking-tight text-slate-900 dark:text-white">
           Flashcards

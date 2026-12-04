@@ -7,6 +7,7 @@ import { clearProgress, loadProgress } from '../lib/storage';
 import { getEffectiveCurrentStreak, getLocalDateKey } from '../lib/streak';
 import { StudyProgress } from '../types';
 import { TopicIcon } from '../components/TopicIcon';
+import { SeoHead } from '../components/SeoHead';
 
 export function ProgressPage() {
   const [progress, setProgress] = useState<StudyProgress>(loadProgress);
@@ -49,6 +50,11 @@ export function ProgressPage() {
 
   return (
     <section className="space-y-5">
+      <SeoHead
+        title="Study Progress & Weak Topics"
+        description="Track your per-topic nursing quiz accuracy, flashcard mastery, and daily study streaks."
+        path="/progress"
+      />
       <div>
         <h1 className="text-2xl font-bold tracking-tight text-slate-900 dark:text-white">
           Your Progress

@@ -4,6 +4,7 @@ import { topics } from '../data';
 import { loadProgress } from '../lib/storage';
 import { getEffectiveCurrentStreak, getLocalDateKey, hasAnsweredToday } from '../lib/streak';
 import { TopicIcon } from '../components/TopicIcon';
+import { SeoHead } from '../components/SeoHead';
 
 export function HomePage() {
   const progress = loadProgress();
@@ -19,6 +20,11 @@ export function HomePage() {
 
   return (
     <section className="space-y-5">
+      <SeoHead
+        title="MedSnap Study — Nursing Quizzes & Flashcards by @medsnapdaily"
+        description="Free, lightweight, offline-ready nursing and medical student quizzes, flashcards, and daily questions by @medsnapdaily."
+        path="/"
+      />
       {/* Hero / Daily Streak Banner */}
       <div className="rounded-3xl bg-gradient-to-br from-teal-700 to-teal-800 p-5 text-white shadow-sm dark:from-teal-600 dark:to-teal-800">
         <div className="flex items-start justify-between gap-3">

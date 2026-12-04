@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://medsnap-study.vercel.app/sitemap.xml

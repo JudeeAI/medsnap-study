@@ -3,12 +3,18 @@ import { Link } from 'react-router-dom';
 import { topics } from '../data';
 import { loadProgress } from '../lib/storage';
 import { TopicIcon } from '../components/TopicIcon';
+import { SeoHead } from '../components/SeoHead';
 
 export function QuizzesPage() {
   const progress = loadProgress();
 
   return (
     <section className="space-y-5">
+      <SeoHead
+        title="Nursing Quizzes by Topic"
+        description="Practise Cardiovascular, Pharmacology, Fundamentals, Respiratory, Endocrine, and Maternal & Child Health nursing quizzes."
+        path="/quizzes"
+      />
       <div>
         <h1 className="text-2xl font-bold tracking-tight text-slate-900 dark:text-white">
           Topic Quizzes

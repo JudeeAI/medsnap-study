@@ -13,6 +13,7 @@ import { calculatePercentage, prepareQuizSession, ShuffledQuestion } from '../li
 import { loadProgress, recordQuizAttempt } from '../lib/storage';
 import { Question } from '../types';
 import { InfographicCard } from '../components/InfographicCard';
+import { SeoHead } from '../components/SeoHead';
 
 interface AnswerRecord {
   question: ShuffledQuestion;
@@ -225,6 +226,11 @@ export function QuizPlayPage() {
 
   return (
     <section className="space-y-4">
+      <SeoHead
+        title={`${topic.name} Nursing Quiz`}
+        description={`${topic.description} (${topic.questionCount} questions with explanations).`}
+        path={`/quizzes/${topic.slug}`}
+      />
       <div className="flex items-center justify-between gap-2">
         <Link
           to="/quizzes"

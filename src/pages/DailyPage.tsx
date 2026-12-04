@@ -12,6 +12,7 @@ import {
 } from '../lib/streak';
 import { DailyRecord, Question } from '../types';
 import { InfographicCard } from '../components/InfographicCard';
+import { SeoHead } from '../components/SeoHead';
 
 export function DailyPage() {
   const todayKey = getLocalDateKey();
@@ -118,6 +119,11 @@ export function DailyPage() {
 
   return (
     <section className="space-y-4">
+      <SeoHead
+        title="Daily Nursing Question & Streak"
+        description="Answer today's nursing practice question, build your study streak, and share your result."
+        path="/daily"
+      />
       <div className="flex items-center justify-between gap-3 rounded-2xl border border-teal-200 bg-teal-50 p-4 dark:border-teal-900 dark:bg-teal-950/40">
         <div className="flex items-center gap-3">
           <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-teal-700 text-white dark:bg-teal-500 dark:text-slate-950">
