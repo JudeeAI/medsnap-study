@@ -23,8 +23,9 @@ Designed mobile-first for students on phones with limited data: fast loads, comp
 2. **Daily Question determinism & timezone**: Picks the daily question using an FNV-1a hash of the user's local calendar date (`YYYY-MM-DD`) across all questions sorted by `id`, so everyone gets the same question for that date and streaks align with the student's local day.
 3. **Best score calculation**: `bestScore` per topic updates only on full-topic quiz attempts (retrying only missed questions still counts toward total answered/accuracy without distorting full-topic best scores).
 4. **Static + dynamic SEO tags**: `index.html` ships default Open Graph and Twitter card tags pointing to `/og-image.png` for social crawlers (WhatsApp, X), while `SeoHead` updates titles, descriptions, and canonical URLs per route.
-5. **Placeholders**: Social URLs (`instagramUrl`, `xUrl`), `siteUrl`, and `requestTopicEmail` live in `src/lib/config.ts` so you can update them in one file directly on GitHub's web editor.
-6. **Clinical review flag**: Every quiz question and flashcard includes `"reviewed": false` so you can audit clinical accuracy and flip each item to `true` before promoting it.
+5. **Links & contact**: Social links, including TikTok, and the topic-request email live in `src/lib/config.ts` so you can update them in one file directly on GitHub's web editor.
+6. **Authentication preview**: `/login` and `/signup` provide the account-page UI, but authentication is not connected to a backend. The forms do not send or save credentials; do not enter a real password.
+7. **Clinical review flag**: Every quiz question and flashcard includes `"reviewed": false` so you can audit clinical accuracy and flip each item to `true` before promoting it.
 
 ---
 
