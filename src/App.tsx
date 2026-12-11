@@ -23,6 +23,12 @@ const ProgressPage = lazy(() =>
 const NotFoundPage = lazy(() =>
   import('./pages/NotFoundPage').then((m) => ({ default: m.NotFoundPage }))
 );
+const LoginPage = lazy(() =>
+  import('./pages/AuthPage').then((m) => ({ default: () => <m.AuthPage mode="login" /> }))
+);
+const SignupPage = lazy(() =>
+  import('./pages/AuthPage').then((m) => ({ default: () => <m.AuthPage mode="signup" /> }))
+);
 
 function RouteFallback() {
   return (
@@ -44,6 +50,8 @@ export function App() {
             <Route path="/flashcards" element={<FlashcardsPage />} />
             <Route path="/daily" element={<DailyPage />} />
             <Route path="/progress" element={<ProgressPage />} />
+            <Route path="/login" element={<LoginPage />} />
+            <Route path="/signup" element={<SignupPage />} />
             <Route path="*" element={<NotFoundPage />} />
           </Routes>
         </Suspense>

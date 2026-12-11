@@ -1,5 +1,5 @@
 import { Home, ClipboardCheck, Layers, Flame, BarChart3 } from 'lucide-react';
-import { NavLink } from 'react-router-dom';
+import { NavLink, useLocation } from 'react-router-dom';
 
 const navItems = [
   { to: '/', label: 'Home', icon: Home, end: true },
@@ -10,6 +10,9 @@ const navItems = [
 ];
 
 export function BottomNav() {
+  const { pathname } = useLocation();
+  if (pathname === '/login' || pathname === '/signup') return null;
+
   return (
     <nav
       aria-label="Primary navigation"

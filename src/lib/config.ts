@@ -1,11 +1,12 @@
 export const APP_CONFIG = {
   brandName: 'MedSnap Study',
   handle: '@medsnapdaily',
-  // Update these placeholder URLs and email with your live links
+  // Update social links and contact details here
   siteUrl: 'https://medsnap-study.vercel.app',
   instagramUrl: 'https://instagram.com/medsnapdaily',
   xUrl: 'https://x.com/medsnapdaily',
-  requestTopicEmail: 'medsnapdaily@example.com',
+  tiktokUrl: 'https://www.tiktok.com/@medsnap.daily',
+  requestTopicEmail: 'medsnapdaily1@gmail.com',
   requestTopicSubject: 'MedSnap Study — Topic Request',
   requestTopicBody:
     'Hi @medsnapdaily,\n\nI would love to see a new nursing quiz/flashcard topic on:\n\nTopic name:\nKey concepts to cover:\n',

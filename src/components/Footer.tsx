@@ -1,4 +1,4 @@
-import { ExternalLink, Mail } from 'lucide-react';
+import { ExternalLink, Mail, Music2 } from 'lucide-react';
 import { APP_CONFIG, getRequestTopicHref } from '../lib/config';
 
 export function Footer() {
@@ -22,6 +22,16 @@ export function Footer() {
             className="inline-flex min-h-[36px] items-center gap-1 font-semibold text-teal-700 hover:underline dark:text-teal-400"
           >
             X {APP_CONFIG.handle}
+            <ExternalLink className="h-3 w-3" aria-hidden="true" />
+          </a>
+          <a
+            href={APP_CONFIG.tiktokUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex min-h-[36px] items-center gap-1 font-semibold text-teal-700 hover:underline dark:text-teal-400"
+          >
+            <Music2 className="h-3.5 w-3.5" aria-hidden="true" />
+            TikTok @medsnap.daily
             <ExternalLink className="h-3 w-3" aria-hidden="true" />
           </a>
           <a
