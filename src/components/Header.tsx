@@ -1,6 +1,7 @@
 import { Moon, Sun, Stethoscope } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { ThemeMode } from '../lib/theme';
+import { useAuth } from '../lib/auth';
 
 interface HeaderProps {
   theme: ThemeMode;
@@ -8,6 +9,8 @@ interface HeaderProps {
 }
 
 export function Header({ theme, onToggleTheme }: HeaderProps) {
+  const { user, loading, signOut } = useAuth();
+
   return (
     <header className="sticky top-0 z-30 border-b border-slate-200 bg-white/95 backdrop-blur dark:border-slate-800 dark:bg-slate-900/95">
       <div className="mx-auto flex h-14 max-w-2xl items-center justify-between px-4">
@@ -30,18 +33,38 @@ export function Header({ theme, onToggleTheme }: HeaderProps) {
         </Link>
 
         <div className="flex items-center gap-1.5">
-          <Link
-            to="/login"
-            className="flex min-h-[40px] items-center rounded-lg px-2 text-xs font-bold text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-800 sm:px-3 sm:text-sm"
-          >
-            Log in
-          </Link>
-          <Link
-            to="/signup"
-            className="flex min-h-[40px] items-center rounded-lg bg-teal-700 px-2.5 text-xs font-bold text-white hover:bg-teal-800 dark:bg-teal-500 dark:text-slate-950 dark:hover:bg-teal-400 sm:px-3 sm:text-sm"
-          >
-            Sign up
-          </Link>
+          {!loading && (user ? (
+            <>
+              <span
+                title={user.email ?? 'Signed in'}
+                className="hidden max-w-32 truncate text-xs font-medium text-slate-600 dark:text-slate-300 sm:block"
+              >
+                {user.email}
+              </span>
+              <button
+                type="button"
+                onClick={() => void signOut().catch(() => undefined)}
+                className="flex min-h-[40px] items-center rounded-lg px-2 text-xs font-bold text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-800 sm:px-3 sm:text-sm"
+              >
+                Log out
+              </button>
+            </>
+          ) : (
+            <>
+              <Link
+                to="/login"
+                className="flex min-h-[40px] items-center rounded-lg px-2 text-xs font-bold text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-800 sm:px-3 sm:text-sm"
+              >
+                Log in
+              </Link>
+              <Link
+                to="/signup"
+                className="flex min-h-[40px] items-center rounded-lg bg-teal-700 px-2.5 text-xs font-bold text-white hover:bg-teal-800 dark:bg-teal-500 dark:text-slate-950 dark:hover:bg-teal-400 sm:px-3 sm:text-sm"
+              >
+                Sign up
+              </Link>
+            </>
+          ))}
           <button
             type="button"
             onClick={onToggleTheme}

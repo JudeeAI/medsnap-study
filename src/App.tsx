@@ -1,6 +1,7 @@
 import { lazy, Suspense } from 'react';
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
 import { Layout } from './components/Layout';
+import { AuthProvider } from './lib/auth';
 
 const HomePage = lazy(() =>
   import('./pages/HomePage').then((m) => ({ default: m.HomePage }))
@@ -40,23 +41,25 @@ function RouteFallback() {
 
 export function App() {
   return (
-    <BrowserRouter>
-      <Layout>
-        <Suspense fallback={<RouteFallback />}>
-          <Routes>
-            <Route path="/" element={<HomePage />} />
-            <Route path="/quizzes" element={<QuizzesPage />} />
-            <Route path="/quizzes/:topicId" element={<QuizPlayPage />} />
-            <Route path="/flashcards" element={<FlashcardsPage />} />
-            <Route path="/daily" element={<DailyPage />} />
-            <Route path="/progress" element={<ProgressPage />} />
-            <Route path="/login" element={<LoginPage />} />
-            <Route path="/signup" element={<SignupPage />} />
-            <Route path="*" element={<NotFoundPage />} />
-          </Routes>
-        </Suspense>
-      </Layout>
-    </BrowserRouter>
+    <AuthProvider>
+      <BrowserRouter>
+        <Layout>
+          <Suspense fallback={<RouteFallback />}>
+            <Routes>
+              <Route path="/" element={<HomePage />} />
+              <Route path="/quizzes" element={<QuizzesPage />} />
+              <Route path="/quizzes/:topicId" element={<QuizPlayPage />} />
+              <Route path="/flashcards" element={<FlashcardsPage />} />
+              <Route path="/daily" element={<DailyPage />} />
+              <Route path="/progress" element={<ProgressPage />} />
+              <Route path="/login" element={<LoginPage />} />
+              <Route path="/signup" element={<SignupPage />} />
+              <Route path="*" element={<NotFoundPage />} />
+            </Routes>
+          </Suspense>
+        </Layout>
+      </BrowserRouter>
+    </AuthProvider>
   );
 }
 

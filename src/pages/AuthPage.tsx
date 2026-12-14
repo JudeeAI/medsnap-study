@@ -1,20 +1,52 @@
-import { useState, FormEvent } from 'react';
+import { FormEvent, useEffect, useState } from 'react';
 import { ArrowRight, Eye, EyeOff, LockKeyhole, Mail, Stethoscope } from 'lucide-react';
-import { Link } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import { SeoHead } from '../components/SeoHead';
+import { useAuth } from '../lib/auth';
 
 type AuthMode = 'login' | 'signup';
 
 export function AuthPage({ mode }: { mode: AuthMode }) {
   const isSignup = mode === 'signup';
+  const navigate = useNavigate();
+  const { configured, user, signIn, signUp } = useAuth();
   const [showPassword, setShowPassword] = useState(false);
   const [notice, setNotice] = useState('');
+  const [noticeType, setNoticeType] = useState<'success' | 'error'>('error');
+  const [busy, setBusy] = useState(false);
 
-  function handleSubmit(event: FormEvent<HTMLFormElement>) {
+  useEffect(() => {
+    if (user) navigate('/', { replace: true });
+  }, [user, navigate]);
+
+  async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    setNotice(
-      `${isSignup ? 'Account creation' : 'Account sign-in'} is not connected yet. Your information was not sent or saved.`
-    );
+    setNotice('');
+    if (!configured) {
+      setNotice('MongoDB authentication is not configured on this deployment. Set the server-only MONGODB_URI environment variable, then redeploy. Your credentials were not sent or saved.');
+      setNoticeType('error');
+      return;
+    }
+
+    const formData = new FormData(event.currentTarget);
+    const email = String(formData.get('email') ?? '').trim();
+    const password = String(formData.get('password') ?? '');
+    setBusy(true);
+    try {
+      if (isSignup) {
+        const fullName = String(formData.get('name') ?? '').trim();
+        await signUp(email, password, fullName);
+        navigate('/', { replace: true });
+      } else {
+        await signIn(email, password);
+        navigate('/', { replace: true });
+      }
+    } catch (error) {
+      setNotice(error instanceof Error ? error.message : 'We could not complete that request. Please try again.');
+      setNoticeType('error');
+    } finally {
+      setBusy(false);
+    }
   }
 
   return (
@@ -76,6 +108,7 @@ export function AuthPage({ mode }: { mode: AuthMode }) {
                 </span>
                 <input
                   autoComplete="name"
+                  disabled={!configured || busy}
                   name="name"
                   type="text"
                   placeholder="e.g. Alex Johnson"
@@ -93,6 +126,7 @@ export function AuthPage({ mode }: { mode: AuthMode }) {
                 <Mail className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" aria-hidden="true" />
                 <input
                   autoComplete="email"
+                  disabled={!configured || busy}
                   name="email"
                   type="email"
                   placeholder="you@example.com"
@@ -110,6 +144,7 @@ export function AuthPage({ mode }: { mode: AuthMode }) {
                 <LockKeyhole className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" aria-hidden="true" />
                 <input
                   autoComplete={isSignup ? 'new-password' : 'current-password'}
+                  disabled={!configured || busy}
                   name="password"
                   type={showPassword ? 'text' : 'password'}
                   placeholder={isSignup ? 'At least 8 characters' : 'Enter your password'}
@@ -119,6 +154,7 @@ export function AuthPage({ mode }: { mode: AuthMode }) {
                 />
                 <button
                   type="button"
+                  disabled={!configured || busy}
                   aria-label={showPassword ? 'Hide password' : 'Show password'}
                   onClick={() => setShowPassword((visible) => !visible)}
                   className="absolute right-1 top-1 flex h-10 w-10 items-center justify-center rounded-lg text-slate-500 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800"
@@ -137,20 +173,29 @@ export function AuthPage({ mode }: { mode: AuthMode }) {
 
             <button
               type="submit"
-              className="flex min-h-[48px] w-full items-center justify-center gap-2 rounded-xl bg-teal-700 px-4 text-sm font-bold text-white transition-colors hover:bg-teal-800 dark:bg-teal-500 dark:text-slate-950 dark:hover:bg-teal-400"
+              disabled={!configured || busy}
+              className="flex min-h-[48px] w-full items-center justify-center gap-2 rounded-xl bg-teal-700 px-4 text-sm font-bold text-white transition-colors hover:bg-teal-800 disabled:cursor-not-allowed disabled:opacity-50 dark:bg-teal-500 dark:text-slate-950 dark:hover:bg-teal-400"
             >
-              {isSignup ? 'Create account' : 'Log in'}
+              {busy ? 'Please wait…' : isSignup ? 'Create account' : 'Log in'}
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </button>
           </form>
 
-          {notice ? (
+          {!configured && (
             <p role="status" className="mt-4 rounded-xl border border-amber-200 bg-amber-50 p-3 text-xs leading-relaxed text-amber-900 dark:border-amber-900/60 dark:bg-amber-950/40 dark:text-amber-200">
-              {notice}
+              To enable account authentication, configure the server-only <code>MONGODB_URI</code> setting in your deployment environment, then redeploy. The form is disabled until the API confirms MongoDB is configured; credentials are not sent or saved.
             </p>
-          ) : (
-            <p className="mt-4 rounded-xl bg-slate-50 p-3 text-xs leading-relaxed text-slate-500 dark:bg-slate-950 dark:text-slate-400">
-              Account authentication is not set up yet. This page is a preview; please don’t enter a real password.
+          )}
+          {notice && (
+            <p
+              role="status"
+              className={`mt-4 rounded-xl border p-3 text-xs leading-relaxed ${
+                noticeType === 'success'
+                  ? 'border-teal-200 bg-teal-50 text-teal-900 dark:border-teal-900/60 dark:bg-teal-950/40 dark:text-teal-200'
+                  : 'border-amber-200 bg-amber-50 text-amber-900 dark:border-amber-900/60 dark:bg-amber-950/40 dark:text-amber-200'
+              }`}
+            >
+              {notice}
             </p>
           )}
 
