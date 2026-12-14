@@ -24,7 +24,7 @@ Designed mobile-first for students on phones with limited data: fast loads, comp
 3. **Best score calculation**: `bestScore` per topic updates only on full-topic quiz attempts (retrying only missed questions still counts toward total answered/accuracy without distorting full-topic best scores).
 4. **Static + dynamic SEO tags**: `index.html` ships default Open Graph and Twitter card tags pointing to `/og-image.png` for social crawlers (WhatsApp, X), while `SeoHead` updates titles, descriptions, and canonical URLs per route.
 5. **Links & contact**: Social links, including TikTok, and the topic-request email live in `src/lib/config.ts` so you can update them in one file directly on GitHub's web editor.
-6. **Authentication preview**: `/login` and `/signup` provide the account-page UI, but authentication is not connected to a backend. The forms do not send or save credentials; do not enter a real password.
+6. **Authentication**: `/login` and `/signup` use a MongoDB-backed API with bcrypt password hashes and HttpOnly session cookies. Study progress is still stored locally in the browser and is not synced between devices.
 7. **Clinical review flag**: Every quiz question and flashcard includes `"reviewed": false` so you can audit clinical accuracy and flip each item to `true` before promoting it.
 
 ---
@@ -151,6 +151,17 @@ Both `vercel.json` and `netlify.toml` are included with SPA routing fallbacks.
 3. Wait for SSL provisioning (usually 1–5 minutes), then update `siteUrl` in `src/lib/config.ts`, `public/robots.txt`, and `public/sitemap.xml`.
 
 ---
+
+## Account Authentication (MongoDB)
+
+Email/password sign-up, sign-in, persistent sessions, and sign-out use a same-origin API backed by MongoDB Atlas. Passwords are hashed with bcrypt; the browser receives only a random, HttpOnly, SameSite cookie, while the database stores a hash of the session token. The MongoDB connection string is used only on the server.
+
+1. Create a MongoDB Atlas cluster and database user. Add the API host's outbound network access according to your Atlas plan and hosting setup; avoid opening database access to the entire internet where possible.
+2. Copy the Atlas connection string and set it as `MONGODB_URI`. Optionally set `MONGODB_DB` (defaults to `medsnap_study`). For local development, put these in an ignored `.env` file based on `.env.example`.
+3. Deploy the project to Vercel and add `MONGODB_URI` (and optionally `MONGODB_DB`) as server environment variables, then redeploy. The authentication API is implemented as a Vercel Function at `/api/auth/[action]`; do not prefix the MongoDB variables with `VITE_` or expose them in browser code.
+4. Visit `/signup` to create an account. New accounts are signed in immediately. The API currently does not send email verification or password-reset messages.
+
+When MongoDB is not configured, the account form stays disabled and explains that setup is needed. Study progress continues to be stored in the browser and is not synced to accounts. The regular local development command starts both the Vite app and the local API; configure `MONGODB_URI` in `.env` to test actual account creation.
 
 ## Optional: Weekly Leaderboard (Supabase)
 
